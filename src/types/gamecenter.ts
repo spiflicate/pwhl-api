@@ -365,6 +365,8 @@ export interface BoxScore {
          servedBy: CenterPlayer;
          isPowerPlay: boolean;
          isBench: boolean;
+         /** Always null so far, bench penalties included (added 2026-12) */
+         coach: null;
       }[];
    }[];
    penaltyShots: {
@@ -510,6 +512,8 @@ export interface GameEventPenalty {
       servedBy: CenterPlayer;
       isPowerPlay: boolean;
       isBench: boolean;
+      /** Always null so far, bench penalties included (added 2026-12) */
+      coach: null;
    };
 }
 

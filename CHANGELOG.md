@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `coach` on `games.boxScore` and `games.events` penalties: HockeyTech
+  started sending this field in December 2026. Every penalty seen so far,
+  bench penalties included, has `null`.
+
 ## [0.2.1]
 
 ### Fixed
