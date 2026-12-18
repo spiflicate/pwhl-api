@@ -1922,6 +1922,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
             {
                game_penalty_id: 2110,
@@ -1965,6 +1966,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
             {
                game_penalty_id: 2111,
@@ -2008,6 +2010,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
             {
                game_penalty_id: 2112,
@@ -2051,6 +2054,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
          ],
       },
@@ -2255,6 +2259,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
             {
                game_penalty_id: 2113,
@@ -2298,6 +2303,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
             {
                game_penalty_id: 2115,
@@ -2341,6 +2347,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
          ],
       },
@@ -2555,6 +2562,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
             {
                game_penalty_id: 2117,
@@ -2598,6 +2606,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
             {
                game_penalty_id: 2118,
@@ -2641,6 +2650,7 @@ export default {
                },
                isPowerPlay: true,
                isBench: false,
+               coach: null,
             },
          ],
       },

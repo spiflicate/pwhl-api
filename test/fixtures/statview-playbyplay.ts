@@ -369,6 +369,7 @@ export default [
          },
          isPowerPlay: true,
          isBench: false,
+         coach: null,
       },
    },
    {
@@ -412,6 +413,7 @@ export default [
          },
          isPowerPlay: true,
          isBench: false,
+         coach: null,
       },
    },
    {
